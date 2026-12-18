@@ -9,8 +9,8 @@ Offline off-road telemetry HUD for Android featuring real-time pitch & roll incl
 
 ## How It Works
 - **Tilt & Inclinometer:** Uses your phone's best available motion sensors (preferring gyro/accel fusion so metal cabs don't throw it off, with automatic fallbacks) plus 3D calibration so angled or overhead mounts read true.
-- **Speed, Altitude & Heading:** Reads straight from your GPS chip off-grid—no cell signal or Google Play Services needed. Heading follows your actual travel direction while moving (so it won't spin wildly when parked), and speed stays locked at `0` at a standstill.
-- **GPX & Waypoints:** Saves tracks locally as `.gpx` files—including background logging with a persistent notification—with everything kept offline.
+- **Speed, Altitude & Heading:** Reads straight from your GPS chip off-grid, no cell signal or Google Play Services needed. Heading follows your actual travel direction while moving (so it won't spin wildly when parked), and speed stays locked at `0` at a standstill.
+- **GPX & Waypoints:** Saves tracks locally as `.gpx` files including background logging with a persistent notification with everything kept offline.
 
 
 ## Download
