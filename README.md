@@ -22,6 +22,13 @@ This app is **not** a certified vehicle safety instrument or a substitute for so
 ## Privacy Policy
 OverTilt works 100% offline with zero data collection or tracking. Read the full [Privacy Policy](privacy-policy.md).
 
-## Contact & Updates
+## Contact
 - **Email:** [pistonslap.overland@gmail.com](mailto:pistonslap.overland@gmail.com)
+
+## Screenshots
+<img width="1759" height="781" alt="overtilt_preview_main_green" src="https://github.com/user-attachments/assets/32ef8725-e83b-4c46-998c-c14449fe8196" /> 
+
+<img width="1755" height="786" alt="overtilt_preview_inclinometer" src="https://github.com/user-attachments/assets/825143d9-318d-4b4d-acf8-aed7a54a4fc5" />
+
+<img width="1264" height="563" alt="overtilt_preview_gps" src="https://github.com/user-attachments/assets/a976bc79-edd6-4b7b-9b57-5b748c185dfc" />
 
