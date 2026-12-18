@@ -7,10 +7,15 @@ Offline off-road telemetry HUD for Android featuring real-time pitch & roll incl
 > **Status:** Public Beta (`v1.5-beta`) Expect layout tweaks, new features, and improvements as development continues.
 > It should be stable, though it has only been tested on a limited number of devices. Don't hesitate to reach out if you run into any issues.
 
+## Planned Features
+- **Vehicle Selection:** Presets featuring known off-road rigs for the inclinometer gauges. (The 2Door XJ is a placeholder ^^)
+- **Portrait Mode** *(considering)*: Optional vertical layout support for upright mounts.
+
+
 ## How It Works
 - **Tilt & Inclinometer:** Uses your phone's best available motion sensors (preferring gyro/accel fusion so metal cabs don't throw it off, with automatic fallbacks) plus 3D calibration so angled or overhead mounts read true.
 - **Speed, Altitude & Heading:** Reads straight from your GPS chip off-grid, no cell signal or Google Play Services needed. Heading follows your actual travel direction while moving (so it won't spin wildly when parked), and speed stays locked at `0` at a standstill.
-- **GPX & Waypoints:** Saves tracks locally as `.gpx` files including background logging with a persistent notification with everything kept offline.
+- **GPX & Waypoints:** Saves tracks locally as `.gpx` files including background logging with a persistent notification and everything kept offline.
 
 
 ## Download
