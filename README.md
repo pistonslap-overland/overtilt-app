@@ -9,7 +9,10 @@ Offline off-road telemetry HUD for Android featuring real-time pitch & roll incl
 > **Status:** Public Beta (`v1.0-beta`) — expect layout tweaks and improvements as development continues.
 
 ## Download
-Grab the latest APK from the **Releases** tab on the right side of this page.
+
+- **[Download OverTilt-beta.apk (v1.0-beta)](https://github.com/pistonslap-overland/overtilt-app/releases/download/v1.0-beta/OverTilt-beta.apk)**
+- [v1.0-beta Release Page](https://github.com/pistonslap-overland/overtilt-app/releases/tag/v1.0-beta)
+
 
 ## Safety & Reference Disclaimer
 OverTilt is an informational reference tool designed for off-road enthusiasts. Pitch, roll, speed, heading, altitude, and GPS readings depend on your device's internal sensors and satellite reception and may be inaccurate, delayed, or affected by mounting position, vibration, terrain, or weather.
