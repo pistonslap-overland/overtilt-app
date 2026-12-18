@@ -4,7 +4,7 @@
 
 Offline off-road telemetry HUD for Android featuring real-time pitch & roll inclinometer, tilt warnings, GPS speed, compass heading, altitude, saved waypoints, and offline GPX track recording & export.
 
-> **Status:** Public Beta (`v1.5-beta`) — expect layout tweaks, new features, and improvements as development continues.
+> **Status:** Public Beta (`v1.5-beta`) Expect layout tweaks, new features, and improvements as development continues.
 > It should be stable, though it has only been tested on a limited number of devices. Don't hesitate to reach out if you run into any issues.
 
 ## How It Works
