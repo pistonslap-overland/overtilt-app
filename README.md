@@ -23,7 +23,7 @@ Offline off-road telemetry HUD for Android featuring real-time pitch & roll incl
 
 > **Requirements:** Android 7.0+ (API 24) · **Sensors:** GPS & tilt/motion sensor (rotation vector, gravity, or accelerometer;
 
-- **[Download OverTilt_v1_6b.apk (v1.5b)](https://github.com/pistonslap-overland/overtilt-app/releases/download/v1.6b/OverTilt.v1.6b.apk)** 
+- **[Download OverTilt_v1_6b.apk (v1.6b)](https://github.com/pistonslap-overland/overtilt-app/releases/download/v1.6b/OverTilt.v1.6b.apk)** 
 - [v1.6b Release Page](https://github.com/pistonslap-overland/overtilt-app/releases/tag/v1.6b)
 
 ## Screenshots
