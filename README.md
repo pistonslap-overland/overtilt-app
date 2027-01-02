@@ -2,47 +2,43 @@
   <img src="overtilt_banner.png" alt="OverTilt" width="380" />
 </p>
 
-Offline off-road telemetry HUD for Android featuring real-time pitch & roll inclinometer, tilt warnings, GPS speed, compass heading, altitude, saved waypoints, and offline GPX track recording, preview & export.
+Offline-first off-road telemetry suite for Android phones, tablets, and head units featuring a real-time pitch & roll inclinometer, tilt alerts, GPS telemetry, offline/online vector trail maps, saved waypoints, and GPX track recording, preview & export.
 
-> **Status:** Public Beta (`v1.6-beta`) Expect layout tweaks, new features, and improvements as development continues.
-> It should be stable, though it has only been tested on a limited number of devices. Don't hesitate to reach out if you run into any issues.
+> **Status:** Closed Beta — Currently in private testing with a small group of testers as development continues. Expect ongoing refinements, layout tweaks, and new features.
+
+## Features
+- **Dashboard:** All-in-one mounted HUD with live pitch & roll gauges, speed, altitude, trip distance, elevation gain/loss, heading, session timer, clock, and active waypoint guidance.
+- **Inclinometer:** Full-screen pitch & roll gauges with live session peaks, customizable visual and audio tilt warnings, sensor damping (`FAST` / `TRAIL` / `HEAVY`), and axis inversion.
+- **GPS Telemetry & Waypoints:** Works completely offline via your device's GPS receiver — live speed, compass heading, altitude, coordinates (hold to copy), categorized pins with import/export, and live bearing/distance guidance.
+- **Trail Map & Offline Maps:** Vector maps with online and offline modes, downloadable country packs (internal storage or SD card), custom local `.pmtiles` support, optional hillshading, POI filters, and GPX route overlays.
+- **GPX Track Recording:** Record, pause, and resume drives directly from GPS Telemetry or Trail Map with background logging and a live notification, plus elevation profile previews and `.gpx` export.
+- **Customizable Cockpit UI:** Dark & Light themes, selectable accent colors (including custom), toggleable topographic contour backdrop, `NORMAL` / `LARGE` text scaling, optional top navigation bar, and adaptive scaling across phones, tablets, and head units.
 
 ## Planned Features
-- **GPS Maps:** offline and online maps features (under consideration)
-- **Vehicle Selection:** Presets featuring known off-road rigs for the inclinometer gauges. (The 2Door XJ is a placeholder ^^)
-- **Portrait Mode** *(considering)*: Optional vertical layout support for upright mounts.
-
+- **Portrait Mode:** Dedicated vertical layouts for upright mounts.
+- **Vehicle Selection:** Selectable presets featuring known off-road rigs for the inclinometer gauges *(the 2-door XJ is just the placeholder)*.
 
 ## How It Works
-- **Tilt & Inclinometer:** Uses your phone's best available motion sensors (preferring gyro/accel fusion so metal cabs don't throw it off, with automatic fallbacks) plus 3D calibration so angled or overhead mounts read true.
-- **Speed, Altitude & Heading:** Reads straight from your GPS chip off-grid, no cell signal or Google Play Services needed. Heading follows your actual travel direction while moving (so it won't spin wildly when parked), and speed stays locked at `0` at a standstill.
-- **GPX & Waypoints:** Saves tracks locally as `.gpx` files including background logging with a persistent notification and everything kept offline.
+- **Tilt & Inclinometer:** Uses your device's best available motion sensors (preferring gyro/accelerometer fusion so metal cabs don't throw it off, with automatic fallbacks) plus 3D mount zeroing so angled or overhead mounts read true.
+- **Speed, Altitude & Heading:** Reads straight from your GPS chip off-grid — no cell signal or Google Play Services needed. Heading follows your actual travel direction while moving (so it won't spin wildly when parked), and speed stays locked at `0` at a standstill.
+- **Maps, GPX & Waypoints:** Downloaded country packs, local `.pmtiles`, saved pins, and recorded `.gpx` tracks are all stored locally on your device, with background logging supported via a persistent notification. Internet is only used when you choose Online Map mode, enable online hillshading, or download offline map packs.
 
-
-## Download
-
-> **Requirements:** Android 7.0+ (API 24) · **Sensors:** GPS & tilt/motion sensor (rotation vector, gravity, or accelerometer;
-
-- **[Download OverTilt_v1_6b.apk (v1.6b)](https://github.com/pistonslap-overland/overtilt-app/releases/download/v1.6b/OverTilt.v1.6b.apk)** 
-- [v1.6b Release Page](https://github.com/pistonslap-overland/overtilt-app/releases/tag/v1.6b)
+## Requirements
+- **OS:** Android 7.0+ (API 24)
+- **Sensors:** GPS & motion/tilt sensor (rotation vector, gravity, or accelerometer)
 
 ## Screenshots
 
-| | |
-| :---: | :---: |
-| <img src="https://github.com/user-attachments/assets/45a69578-4165-4a9b-bd95-78f801f773d0" alt="Screenshot_20261218_232918" width="420" /> | <img src="https://github.com/user-attachments/assets/7bfe631e-b82d-4e3f-bfc3-3fbfaab3a667" alt="Screenshot_20261218_233119" width="420" /> |
-| <img src="https://github.com/user-attachments/assets/5a8efbe7-d308-41c5-b2f1-f8da233c36a4" alt="Screenshot_20261218_233108" width="420" /> | <img src="https://github.com/user-attachments/assets/a1c7d3f7-f4d2-4c9e-9e51-8609f265c1a2" alt="Screenshot_20261218_233034" width="420" /> |
-| <img src="https://github.com/user-attachments/assets/26978169-ad49-4326-b271-45a780631a08" alt="Screenshot_20261218_232548" width="420" /> | <img src="https://github.com/user-attachments/assets/8c36efb9-9e72-4ab4-98f2-a8c21cb0afbb" alt="Screenshot_20261218_232430" width="420" /> |
-| <img src="https://github.com/user-attachments/assets/9bf5303b-9a3d-4011-8a63-a980577cee85" alt="Screenshot_20261218_232611" width="420" /> | <img src="https://github.com/user-attachments/assets/5f866c51-a775-4285-bd00-485e5452406f" alt="Screenshot_20261218_232430" width="420" /> |
 
 
 ## Safety & Reference Disclaimer
-OverTilt is an informational reference tool designed for off-road enthusiasts. Pitch, roll, speed, heading, altitude, and GPS readings depend on your device's internal sensors and satellite reception and may be inaccurate, delayed, or affected by mounting position, vibration, terrain, or weather.
+OverTilt is an informational reference tool designed for off-road enthusiasts. Pitch, roll, speed, heading, altitude, GPS, map, and GPX route data depend on device sensors, satellite reception, and third-party map sources, and may be inaccurate, outdated, delayed, or affected by mounting position, vibration, terrain, or weather.
 
-This app is **not** a certified vehicle safety instrument or a substitute for sound driving judgment. Always obey local laws, avoid interacting with your device while driving, and operate your vehicle safely. The developer (**@pistonslap.overland**) assumes no liability for any damage, injury, or loss resulting from the use of this app.
+This app is **not** a certified vehicle safety or navigation instrument and is not a substitute for sound driving judgment or real-world trail assessment. Always obey local laws, respect road and land closures, avoid interacting with your device while driving, and operate your vehicle safely. The developer (**@pistonslap.overland**) assumes no liability for any damage, injury, or loss resulting from the use of this app.
 
 ## Privacy Policy
-OverTilt works 100% offline with zero data collection or tracking. Read the full [Privacy Policy](privacy-policy.md).
+OverTilt is built offline-first with zero accounts, zero ads, and zero data collection or tracking. Read the full [Privacy Policy](privacy-policy.md).
 
 ## Contact
 - **Email:** [pistonslap.overland@gmail.com](mailto:pistonslap.overland@gmail.com)
+- **Instagram:** [@pistonslap.overland](https://www.instagram.com/pistonslap.overland/)
